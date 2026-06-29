@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div>
+        <p><b>Ejercicio 1: Validación de formulario.</b><br><b>Consigna:</b> Crea un formulario que valide si el campo
+            de nombre está vacío. Si está vacío, muestra un mensaje de error.
+        </p>
+        <input type="text" id="nombre" placeholder="Ingresa tu nombre">
+        <button type="button" id="btnValidar">Validar</button>
+    </div>
+
+    <div>
+        <p><b>Ejercicio 2: Mostrar y ocultar contenido.</b><br>
+            <b>Consigna:</b> Crea un botón que muestre y oculte un párrafo cuando se haga clic en él.
+        </p>
+        <p id="parrafo">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt nihil
+            repellat harum sit deserunt quia qui pariatur a molestiae necessitatibus? Vero officiis
+            enim iure harum mollitia ducimus similique fugiat repudiandae!</p>
+        <button type="button" id="ocultar">Ocultar párrafo</button>
+    </div>
+
+    <div>
+        <p>
+            <b>Ejercicio 3: Cambiar el color de fondo.</b><br>
+            <b>Consigna:</b> Crea un formulario con un selector de color que cambie el color de fondo de la
+            página cuando se seleccione un color.
+        </p>
+        <form action="#" id="formColor">
+            <input type="color" id="selectColor">
+        </form>
+    </div>
+
+    <div>
+        <p>
+            <b>Ejercicio 4: Contador de clics.</b><br>
+            <b>Consigna:</b> Crea un botón que cuente cuántas veces ha sido clicado y muestre el conteo en la página.
+        </p>
+        <span id="contador">0</span>
+        <button type="button" id="btnClick">Clickeame</button>
+    </div>
+
+    <div>
+        <p>
+            <b>Ejercicio 5: Mostrar la fecha y hora actual.</b><br>
+            <b>Consigna:</b> Crea un botón que muestre la fecha y hora actual en la página cuando se haga clic en él.
+        </p>
+        <button type="button" id="btnFechaHora">Mostrar fecha y hora</button>
+        <span id="fechaHora"></span>
+    </div>
+
+    <div>
+        <p>
+            <b>Ejercicio 6: Cambiar el contenido de un párrafo.</b><br>
+            <b>Consigna:</b> Crea un formulario que permita al usuario ingresar texto y cambiar el contenido de un
+            párrafo con ese texto.
+        </p>
+        <form action="#">
+            <P id="parrCambiar">(Este párrafo va a cambiar cuando escribas algo acá abajo.)</P>
+            <textarea name="txIngresdo" id="txIngresado" cols="40" rows="5" placeholder="Escribe aquí..."></textarea>
+            <br>
+            <button type="button" id="btnCambParrafo">Aceptar</button>
+        </form>
+    </div>
+
+    <div>
+        <p>
+            <b>Ejercicio 7: Mostrar un mensaje de bienvenida.</b><br>
+            <b>Consigna:</b> Crea un formulario que permita al usuario ingresar su nombre y mostrar un mensaje de
+            bienvenida con su nombre.
+        </p>
+        <form action="#" class="formBienvenida">
+            <label for="nomBienvenida">Nombre:</label>
+            <input type="text" id="nomBienvenida" name="nombre" placeholder="Ingresa tu nombre" required>
+            <button type="button" id="btnEnviar">Enviar</button>
+            <div id="msjBienvenida">
+                <div>
+                    <p id="txBienvenida"></p>
+                    <button type="button" id="btnCerrar">Cerrar</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin-left: 10px;
+    background-color: aquamarine;
+}
+
+div {
+    margin-top: 30px;
+}
+
+.formBienvenida {
+    margin-bottom: 20px;
+}
+
+#parrafo {
+    margin-top: 10px;
+    font-size: 22px;
+    width: 50%;
+}
+
+#formColor {
+    height: 200px;
+    width: 200px;
+    margin-top: 20px;
+    background-color: black;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+#contador {
+    margin: 30px 20px;
+    font-size: 18px;
+}
+
+#fechaHora {
+    font-size: 20px;
+    margin: 0 20px;
+    background-color: darkgoldenrod;
+}
+
+#parrCambiar {
+    font-size: 22px;
+    width: 50%;
+    margin: 20px 0;
+}
+
+#msjBienvenida {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+#msjBienvenida div {
+    margin-top: 20px;
+    height: 200px;
+    width: 400px;
+    background-color: limegreen;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#msjBienvenida div p {
+    margin-top: 90px;
+    font-style: italic;
+    font-size: 25px;
+}
+
+button {
+    margin-top: 10px;
+}
